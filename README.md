@@ -153,16 +153,12 @@ Use the following scale:
 | 4 | High |
 | 5 | Very High |
 
-#### Sample AWS Risk Assessment
-Students must use their **actual configuration** while preparing the final table.
+#### AWS Risk Assessment
 
 | Asset | Vulnerability | Threat | Likelihood | Impact | Risk Score | Risk Level | Recommended Mitigation |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| S3 Bucket | Versioning disabled | Accidental/malicious data deletion | 3 | 4 | 12 | High | Enable versioning |
-| S3 Bucket | Access logging disabled | Difficult investigation of unauthorized activity | 3 | 3 | 9 | Medium | Enable appropriate logging |
-| S3 Bucket | Public access enabled* | Unauthorized data access | 4 | 5 | 20 | Critical | Enable Block Public Access |
-| S3 Bucket | Weak access permissions* | Unauthorized modification/access | 3 | 4 | 12 | High | Apply least privilege |
-
+| S3 Bucket (`sairam-cloud-storage-001`) | Versioning disabled | Accidental/malicious data deletion or overwrite | 3 | 4 | 12 | High | Enable Bucket Versioning (and optionally MFA Delete) |
+| S3 Bucket (`sairam-cloud-storage-001`) | Server access logging disabled | Difficult investigation and auditing of unauthorized activity | 3 | 3 | 9 | Medium | Enable Server Access Logging to a dedicated target bucket |
 ---
 
 ### Result
