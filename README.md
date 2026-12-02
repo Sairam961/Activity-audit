@@ -18,7 +18,6 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 | Cloud Platform | Storage Service |
 | :--- | :--- |
 | AWS | Amazon S3 |
-| Microsoft Azure | Azure Blob Storage |
 
 ---
 
