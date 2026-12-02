@@ -39,7 +39,9 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
    * AWS Region
    * Number/type of objects
 
-**Screenshot:** S3 bucket overview.
+<img width="1280" height="574" alt="Screenshot 2026-12-02 084542" src="https://github.com/user-attachments/assets/ee38c513-ee55-4f3b-94b1-d7fb7eaa02b5" />
+
+<img width="1277" height="578" alt="Screenshot 2026-12-02 084525" src="https://github.com/user-attachments/assets/bf5bf4a6-803e-4dde-9db8-d1877262ad7a" />
 
 ---
 
@@ -53,7 +55,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 * `ON` ➔ Secure configuration
 * `OFF` ➔ Potential public-access risk
 
-**Screenshot:** Block Public Access settings.
+<img width="1280" height="544" alt="Screenshot 2026-12-02 084644" src="https://github.com/user-attachments/assets/f1c51d71-1eb4-443d-ac8c-447fb7955d30" />
 
 ---
 
@@ -67,7 +69,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 **Security purpose:**  
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-**Screenshot:** Bucket Versioning.
+<img width="1280" height="403" alt="Screenshot 2026-12-02 084712" src="https://github.com/user-attachments/assets/ceb6d1d3-094a-41b2-8fe4-3e809614b0a1" />
 
 ---
 
@@ -84,7 +86,7 @@ Versioning helps recover previous versions of objects after accidental deletion 
 **Security purpose:**  
 Encryption protects stored data from unauthorized disclosure.
 
-**Screenshot:** Default Encryption.
+<img width="1280" height="309" alt="Screenshot 2026-12-02 084804" src="https://github.com/user-attachments/assets/085ce612-05b8-4b5d-89d7-899bed17cc4d" />
 
 ---
 
@@ -99,7 +101,7 @@ Encryption protects stored data from unauthorized disclosure.
 
 > **Note:** A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
 
-**Screenshot:** Bucket Policy section.
+<img width="1280" height="596" alt="Screenshot 2026-12-02 084834" src="https://github.com/user-attachments/assets/1a88bf0f-ab04-425b-9feb-82f7f492b6f6" />
 
 ---
 
@@ -114,7 +116,7 @@ This means:
 * Objects are owned by the bucket owner.
 * Access is controlled using policies.
 
-**Screenshot:** Object Ownership.
+<img width="1280" height="212" alt="Screenshot 2026-12-02 084855" src="https://github.com/user-attachments/assets/553155b7-6b4e-4f68-b0d3-4f279e297f5b" />
 
 ---
 
@@ -128,7 +130,7 @@ This means:
 **Security purpose:**  
 Logging helps investigate suspicious or unauthorized access to the bucket.
 
-**Screenshot:** Server Access Logging.
+<img width="1280" height="197" alt="Screenshot 2026-12-02 085003" src="https://github.com/user-attachments/assets/838a27b0-fe30-4426-a71b-868dccde1bda" />
 
 ---
 
